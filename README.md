@@ -12,7 +12,7 @@
 
 ### 🛵 **DeliveryGo – Usuarios y Autenticación (Spring Boot + JPA)**
 Módulo de usuarios y autenticación con JWT, dentro de un sistema de microservicios REST. Proyecto grupal, UADE.  
-➡️ https://github.com/CarlaGorgal2002/deliverygo-usuarios-auth
+➡️ https://github.com/Ezrasaf/deliverygo-usuarios-auth
 
 ---
 
