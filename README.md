@@ -1,5 +1,4 @@
-<img width="1536" height="1024" alt="Banner github" src="https://github.com/user-attachments/assets/5e3e197d-5432-404c-82af-57af88322a98" />![Banner](![Banner github.png…]()
-.png)
+<img width="1536" height="1024" alt="Banner github" src="https://github.com/user-attachments/assets/5e3e197d-5432-404c-82af-57af88322a98" />
 
 # 👋 Hola, soy Ezra
 
@@ -10,6 +9,18 @@
 ---
 
 ## 🚀 Proyectos Destacados
+
+### 🛵 **DeliveryGo – Usuarios y Autenticación (Spring Boot + JPA)**
+Módulo de usuarios y autenticación con JWT, dentro de un sistema de microservicios REST. Proyecto grupal, UADE.  
+➡️ https://github.com/CarlaGorgal2002/deliverygo-usuarios-auth
+
+---
+
+### 🧪 **7TEST – QA de una Plataforma de Exámenes**
+QA Lead en un equipo de tres personas durante cinco sprints: casos de prueba, registro de bugs y documentación. UADE.  
+➡️ https://github.com/Ezrasaf/7test-qa
+
+---
 
 ### 🔧 **Sistema de Gestión para Taller Mecánico (Java – MVC + Persistencia)**
 Aplicación completa con arquitectura por capas, patrones SOLID/GRASP, repositorios, controladores y GUI en Swing.  
